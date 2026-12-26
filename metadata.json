@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Archimate AI",
+  "description": "An intelligent platform for designing, visualizing, and generating professional 2D and 3D residential house blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
